@@ -1,8 +1,8 @@
 {
   "job_id": 0,
-  "run_time": "2026-06-29 04:10 UTC",
-  "total_doi": 21873,
-  "new_this_run": 6142,
-  "queries_done": 190,
-  "queries_total": 190
+  "run_time": "2026-12-06 11:40 UTC",
+  "total_doi": 129073,
+  "new_this_run": 107200,
+  "queries_done": 277,
+  "queries_total": 277
 }
